@@ -94,7 +94,7 @@
     "karma": "^6.3.2",
     "postcss": "^8.2.13",
     "postcss-cli": "^8.3.1",
-    "rollup": "^2.46.0",
+    "rollup": "^4.68.9",
     "sinon": "^22.1.0",
     "video.js": "^7.20.3",
     "videojs-generate-karma-config": "~8.1.0",
