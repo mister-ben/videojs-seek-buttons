@@ -87,7 +87,7 @@
   },
   "devDependencies": {
     "@babel/cli": "^7.13.16",
-    "@babel/runtime": "^7.14.0",
+    "@babel/runtime": "^8.1.4",
     "@videojs/babel-config": "^1.0.0",
     "@videojs/generator-helpers": "~3.2.0",
     "jsdoc": "^4.0.0",
