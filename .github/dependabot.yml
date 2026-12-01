@@ -5,8 +5,16 @@ updates:
     schedule:
       interval: monthly
     groups:
-      development-dependencies:
-        dependency-type: development
+      prod-safe-updates:
+        dependency-type: "production"
+        update-types: ["minor", "patch"]
+        patterns:
+          - "*"
+      dev-safe-updates:
+        dependency-type: "development"
+        update-types: ["minor", "patch"]
+        patterns:
+          - "*"
     commit-message:
       prefix: fix
       prefix-development: chore
